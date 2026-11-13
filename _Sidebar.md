@@ -18,7 +18,6 @@
 - [[Cuestionario y evaluación|Cuestionario-y-evaluacion]]
 - [[Recomendaciones y plan de acción|Recomendaciones-y-plan-de-accion]]
 - [[Historial y evolución|Historial-y-evolucion]]
-- [[Formación y normativa|Formacion-y-normativa]]
 - [[Comunidad|Comunidad]]
 - [[Administración y auditoría|Administracion-y-auditoria]]
 
