@@ -8,12 +8,6 @@ La plataforma también incorpora historial de diagnósticos, recursos de formaci
 
 > El alcance documentado corresponde a una herramienta de orientación y autoevaluación. No realiza escaneo de redes, pruebas de penetración (pentesting), detección automática de vulnerabilidades ni análisis mediante inteligencia artificial.
 
-## Control documental
-
-- **Proyecto:** Pymes Seguras – Plataforma de diagnóstico y acompañamiento en ciberseguridad para PYMES.
-- **Documento base:** Documentación de ingeniería inversa, versión 1.0.
-- **Fecha del documento base:** 9 de noviembre de 2026.
-- **Fuente técnica:** Código fuente `PRACTICA-4-main`, frontend, backend, modelos ORM, rutas y script SQL disponibles.
 
 ## Convenciones de estado
 
